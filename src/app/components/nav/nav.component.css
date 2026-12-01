@@ -12,12 +12,17 @@ nav {
     z-index: 100;
 }
 
-.nav-mark{
-    font-size: 28px;
-    font-weight: 300;
-    color: var(--mist-sage);
-    letter-spacing: 2px;
-    text-decoration: none;
+.nav-mark {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.nav-mark img {
+  display: block;
+  width: 28px;
+  height: auto;
+  transform: translateY(6px);
 }
 
 .nav-links {

@@ -11,24 +11,22 @@
 }
 
 .hero-mark {
-    font-size: 96px;
-    font-weight: 300;
-    color: var(--mist-sage);
-    letter-spacing: 4px;
-    line-height: 1;
+    display: block;
+    height: 74px;
+    width: auto;
     margin-bottom: 28px;
+    object-fit: contain;
     opacity: 0;
     transform: translateY(16px);
     animation: fadeUp 0.7s ease forwards 0.1s;
 }
 
 .hero-name {
-    font-size: 18px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    color: var(--light-text-tertiary);
-    text-transform: lowercase;
+    display: block;
+    height: 20px;
+    width: auto;
     margin-bottom: 36px;
+    object-fit: contain;
     opacity: 0;
     animation: fadeUp 0.7s ease forwards 0.25s;
 }
@@ -94,6 +92,11 @@
 }
 
 @media (max-width: 560px) {
-    .hero-mark {font-size: 72px;}
-    .hero-tagline {font-size: 18px;}
+    .hero-mark {
+        height: 60px;
+    }
+
+    .hero-tagline {
+        font-size: 18px;
+    }
 }

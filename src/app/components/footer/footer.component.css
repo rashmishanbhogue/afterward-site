@@ -11,12 +11,10 @@ footer {
 }
 
 .footer-mark {
-  font-size: 20px;
-  font-weight: 300;
-  color: var(--mist-sage);
-  letter-spacing: 2px;
   display: block;
-  margin-bottom: 10px;
+  width: 20px;
+  height: auto;
+  margin: 0 auto 14px;
 }
 
 .footer-links {
